@@ -1,0 +1,16 @@
+===== SECURITY LOG ANALYSIS REPORT =====
+Total Logs: 13
+Failed Login Attempts: 10
+Successful Login Attempts: 3
+
+===== FAILED LOGIN BY IP =====
+192.0.2.10: 3 attempts
+198.51.100.15: 5 attempts
+203.0.113.50: 2 attempts
+
+===== SUSPICIOUS IP DETECTION =====
+[ALERT] 198.51.100.15 - 5 failed attempts
+
+Note: Alerts indicate suspicious activity,
+not confirmed malicious activity.
+========================================
